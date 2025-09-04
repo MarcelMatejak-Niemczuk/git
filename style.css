@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 200px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+ol {
+    text-align: left;
+    display: inline-block;
+    font-size: 18px;
+}
+
+ol > li {
+    margin-bottom: 20px; 
+}
+
+ul {
+    margin-left: 30px;
+    list-style-type: square; 
+    margin-top: 20px;
+}
